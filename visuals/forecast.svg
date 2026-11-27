@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none">
+  <defs><pattern id="g" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0v31" stroke="#92b3c4" opacity=".22"/></pattern></defs>
+  <path fill="#202d3b" d="M0 0h640v320H0z"/><path fill="url(#g)" d="M0 0h640v320H0z"/>
+  <path d="M64 213l48-22 37 14 45-67 50 21 49-44 30 15 37-43" stroke="#afe9d5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M360 87l43 18 43-48 43 21 43-34 43 21m-215 22 43 34 43-14 43 35 43-15 43 22" stroke="#aae7d8" stroke-width="2.5" stroke-dasharray="7 8" stroke-linecap="round"/>
+  <path d="M360 87l43 18 43-48 43 21 43-34 43 21v84l-43-22-43 15-43-35-43 14z" fill="#9bd3cf" opacity=".11"/><circle cx="360" cy="87" r="6" fill="#afe9d5"/>
+  <text x="64" y="257" fill="#c7dee2" font-family="monospace" font-size="13" letter-spacing="2">ILLUSTRATIVE SERIES</text>
+</svg>
