@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none">
+  <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" stroke="#568681" opacity=".18"/></pattern><radialGradient id="g"><stop stop-color="#284f47"/><stop offset="1" stop-color="#132925"/></radialGradient></defs>
+  <path fill="url(#g)" d="M0 0h640v320H0z"/><path fill="url(#grid)" d="M0 0h640v320H0z"/>
+  <path d="M161 158h91m136 0h91" stroke="#7eac9c" stroke-dasharray="5 7"/><path d="m238 152 8 6-8 6m227-12 8 6-8 6" stroke="#a0e6ca" stroke-width="2"/>
+  <rect x="70" y="111" width="91" height="94" rx="12" fill="#1d3933" stroke="#6eac99"/>
+  <path d="M98 131h30l12 12v37H98zm30 0v13h12m-32 10h23m-23 11h23" stroke="#b2efda" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="252" y="100" width="136" height="116" rx="16" fill="#25453d" stroke="#96d7bb"/>
+  <ellipse cx="320" cy="130" rx="33" ry="10" stroke="#b2efda" stroke-width="2"/>
+  <path d="M287 130v38c0 6 15 10 33 10s33-4 33-10v-38m-66 18c0 6 15 10 33 10s33-4 33-10" stroke="#b2efda" stroke-width="2"/>
+  <rect x="479" y="111" width="91" height="94" rx="12" fill="#1d3933" stroke="#6eac99"/>
+  <path d="M504 141h40v33h-40zm8-6v6m12-6v6m12-6v6m-24 33v6m12-6v6m12-6v6m-38-31h6m-6 12h6m40-12h6m-6 12h6m-34-3 5 5 11-11" stroke="#b2efda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#c1eadb" font-family="monospace" font-size="13" text-anchor="middle"><text x="116" y="236">DOCUMENTS</text><text x="320" y="244">SEMANTIC RETRIEVAL</text><text x="525" y="236">LOCAL MODEL</text></g>
+</svg>

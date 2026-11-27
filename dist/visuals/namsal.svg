@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none">
+  <defs><linearGradient id="bg" x2="640" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#253b35"/><stop offset="1" stop-color="#131f23"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" stroke="#81aa8c" opacity=".18"/></pattern></defs>
+  <path fill="url(#bg)" d="M0 0h640v320H0z"/><path fill="url(#grid)" d="M0 0h640v320H0z"/>
+  <g transform="rotate(-10 320 160)">
+    <rect x="130" y="63" width="380" height="194" rx="16" fill="#243b32" stroke="#60836e"/>
+    <rect x="144" y="77" width="352" height="166" rx="11" fill="#1b2e28" stroke="#60836e"/>
+    <path d="M164 111h312m-312 98h312" stroke="#83a78c" opacity=".65"/>
+    <path d="M174 92h20m-20 135h20m252-135h20m-20 135h20" stroke="#83a78c" stroke-width="2"/>
+    <text x="320" y="172" text-anchor="middle" fill="#d9ebd6" font-family="system-ui,sans-serif" font-size="43" font-weight="700" letter-spacing="2">Namsal Gıda</text>
+    <text x="320" y="195" text-anchor="middle" fill="#b0d2ba" font-family="monospace" font-size="12" letter-spacing="3">TÜRKÇE / ENGLISH</text>
+  </g>
+</svg>

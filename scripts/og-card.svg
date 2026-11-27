@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#70aba0" opacity=".23"/></pattern><radialGradient id="g" cx="84%" cy="40%" r="70%"><stop stop-color="#23403b"/><stop offset="1" stop-color="#0c1114"/></radialGradient></defs>
+  <path fill="url(#g)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#dot)" d="M730 0h470v630H730z"/>
+  <g fill="none" stroke="#557e73"><circle cx="962" cy="315" r="123"/><circle cx="962" cy="315" r="170"/><circle cx="962" cy="315" r="221" stroke-dasharray="3 7"/></g>
+  <text x="962" y="354" text-anchor="middle" fill="#98dfc8" font-family="system-ui,sans-serif" font-weight="750" font-size="108">AK</text>
+  <rect x="78" y="78" width="48" height="4" rx="2" fill="#92e7ca"/>
+  <g fill="#edf4f1" font-family="system-ui,sans-serif" font-weight="720" font-size="104" letter-spacing="-6"><text x="75" y="256">Ali Ismet</text><text x="75" y="361">Kavrak<tspan fill="#92e7ca">.</tspan></text></g>
+  <text x="81" y="434" fill="#b6c9c5" font-family="system-ui,sans-serif" font-size="35">Software Developer</text>
+  <text x="81" y="493" fill="#92e7ca" font-family="monospace" font-size="22" letter-spacing="2">AI &amp; FULL-STACK PROJECTS</text>
+</svg>
